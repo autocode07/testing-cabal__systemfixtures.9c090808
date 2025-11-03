@@ -145,6 +145,7 @@ class FakeFilesystem(Fixture):
             return self._is_fake_path(path)
 
     def _is_fake_symlink(self, src, dst, *args, **kwargs):
+        """TODO: Implement this function"""
         return self._is_fake_path(src) or self._is_fake_path(dst)
 
     def _path_from_fd(self, fileno):
