@@ -1,0 +1,9 @@
+.coverage
+__pycache__
+*.pyc
+dist
+systemfixtures.egg-info
+ChangeLog
+AUTHORS
+.tox
+doc/_build
