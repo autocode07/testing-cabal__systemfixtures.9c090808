@@ -132,8 +132,12 @@ class FakeFilesystem(Fixture):
         return False
 
     def _is_fake_fd(self, fileno, *args, **kwargs):
-        path = self._path_from_fd(fileno)
-        return path.startswith(self.root.path)
+        """TODO: Implement this function"""
+        try:
+            path = self._path_from_fd(fileno)
+            return self._is_fake_path(path)
+        except (OSError, IOError):
+            return False
 
     if six.PY3:
 
